@@ -260,6 +260,10 @@ This tool provides an AI assistant with access to your system in recovery mode. 
 
 Using agentic AI to edit system files involves inherent risks including potential data loss or system instability. No warranty is provided. Use at your own discretion.
 
+## Complementary plugins
+
+- [`snap-it`](https://github.com/danielrosehill/Claude-Snap-It-Plugin): Manage BTRFS snapshots via snapper and btrfs from Claude Code — create, list, diff, rollback, and prune subvolume…
+
 ## License
 
 MIT License - See [LICENSE](LICENSE) for details.
